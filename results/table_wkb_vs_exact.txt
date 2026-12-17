@@ -1,0 +1,9 @@
+check: starting at 12b or 18b changes T by 2e-05 (U-238)
+
+Isotope     exact T      WKB T  WKB / exact
+Po-212     1.65e-14   9.24e-15         0.56
+Po-210     5.03e-27   2.68e-27         0.53
+Rn-222     7.07e-27   3.76e-27         0.53
+Ra-226     4.64e-32   2.44e-32         0.53
+U-238      1.17e-38   6.08e-39         0.52
+Th-232     3.62e-39   1.89e-39         0.52
